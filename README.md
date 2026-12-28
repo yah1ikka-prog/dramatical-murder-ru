@@ -3,11 +3,11 @@
 Здесь две вещи для визуальной новеллы **DRAMAtical Murder** (Nitro+CHiRAL):
 
 - **Русификатор** — неофициальный фанатский перевод. Ставится на английскую Steam-версию и переводит её на русский: весь сюжет, меню, настройки, глоссарий и надписи на картинках.
-- **Прохождение** — какие ответы выбирать для всех 12 концовок, как получить все 18 достижений и открыть галерею. Без пересказа сюжета, ответы на концовки спрятаны.
+- **Прохождение** — какие ответы выбирать для всех 12 концовок, как получить все 18 достижений и открыть галерею. Чем кончается каждая концовка, описано под спойлером.
 
-Версия перевода 1.0, сделана для сборки Steam 26124366.
+Версия перевода 1.1, сделана для сборки Steam 26124366.
 
-**Скачать русификатор:** раздел [Releases](../../releases/latest) → файл `DRAMAticalMurder_RU_v1.0.zip` (около 17 МБ).
+**Скачать русификатор:** раздел [Releases](../../releases/latest) → файл `DRAMAticalMurder_RU_v1.1.zip` (около 17 МБ).
 
 **Читать прохождение:** [все концовки и достижения](Прохождение%20—%20все%20концовки%20и%20достижения.md)
 
@@ -31,7 +31,7 @@
 
 ## Установка
 
-1. Скачайте `DRAMAticalMurder_RU_v1.0.zip` из раздела [Releases](../../releases/latest).
+1. Скачайте `DRAMAticalMurder_RU_v1.1.zip` из раздела [Releases](../../releases/latest).
 2. Распакуйте архив целиком в любую папку (не запускайте прямо из архива).
 3. Закройте игру, если она запущена.
 4. Запустите `Установить русификатор.bat`. Если Windows покажет предупреждение о файле из интернета — нажмите «Подробнее» → «Выполнить в любом случае».
@@ -94,6 +94,6 @@
 
 Unofficial fan-made **Russian translation patch for DRAMAtical Murder** (Nitro+CHiRAL), for the English Steam release (build 26124366). It translates the whole story, menus, settings, glossary and lettering on pictures.
 
-Download `DRAMAticalMurder_RU_v1.0.zip` from [Releases](../../releases/latest), unpack it and run `Установить русификатор.bat`. It finds the game in Steam, checks the version and adds a single file, `patch\ru.npk`; the game's own files are not modified. `Удалить русификатор.bat` removes it. You need to own the game. The game is for adults (18+).
+Download `DRAMAticalMurder_RU_v1.1.zip` from [Releases](../../releases/latest), unpack it and run `Установить русификатор.bat`. It finds the game in Steam, checks the version and adds a single file, `patch\ru.npk`; the game's own files are not modified. `Удалить русификатор.bat` removes it. You need to own the game. The game is for adults (18+).
 
 The repository also has a walkthrough (in Russian) for all 12 endings and all 18 achievements.
